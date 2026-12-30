@@ -31,7 +31,11 @@
    "title": "Kontaktuj nás",
    "intro": "Máš nápad na tip #nekaslinasebe nebo na vylepšení? Chceš nám dát zpětnou vazbu? Neváhej nám napsat a sdílet své zkušenosti. Předem za celý tým Kpsychologovi děkujeme."
   },
-  "archive": "Archiv"
+  "archive": "Archiv",
+  "planner": {
+   "title": "Plánovač týdne",
+   "intro": "Vygeneruj si vlastní den nebo týden s náhodnými tipy pro pravidelnou sebepéči. Nesedí ti některý tip? Vyměň si ho za jiný. Hotový plán si ulož jako odkaz."
+  }
  },
  "en": {
   "tagline": "#nekaslinasebe tips are here for everyone who sometimes gets lost in self-care, feels overwhelmed, or doesn't know how to approach it.",
@@ -65,6 +69,10 @@
    "title": "Contact Us",
    "intro": "Do you have an idea for a #nekaslinasebe tip or improvement? Want to give us feedback? Don't hesitate to write and share your experiences. Thanks in advance from the entire Kpsychologovi team."
   },
-  "archive": "Archive"
+  "archive": "Archive",
+  "planner": {
+   "title": "Week Planner",
+   "intro": "Generate your own day or week with random tips for regular self-care. A tip doesn't suit you? Swap it for another one. Then save your finished plan as a link."
+  }
  }
 }

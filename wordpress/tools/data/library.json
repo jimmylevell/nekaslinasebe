@@ -1,9 +1,36 @@
 {
+ "categories": [
+  {
+   "slug": "emoce",
+   "cs": "Emoce",
+   "en": "Emotion",
+   "color": "#ff6b9d"
+  },
+  {
+   "slug": "fyzicko",
+   "cs": "Fyzičko",
+   "en": "Physical",
+   "color": "#4ecdc4"
+  },
+  {
+   "slug": "mentalko",
+   "cs": "Mentálko",
+   "en": "Mental",
+   "color": "#95e1d3"
+  },
+  {
+   "slug": "socialko",
+   "cs": "Sociálko",
+   "en": "Social",
+   "color": "#ffa07a"
+  }
+ ],
  "tips": [
   {
    "key": "tip-e809f6b8",
    "title": "Zkontroluj si baterky: začátek týdne",
    "title_en": "Check your batteries: start of the week",
+   "category": "fyzicko",
    "image": "assets/img/24-05/img_1_big.jpg",
    "cs": {
     "content": "<p>Při pondělním tipu #nekaslinasebe si společně <strong>zkontrolujeme svou fyzickou a psychickou baterku</strong>. Dnes si můžeš zkusit vyšrafovat své baterky a zjistit, jak jsi na tom energeticky při startu nového týdne.</p>",
@@ -33,6 +60,7 @@
    "key": "tip-dbafa28f",
    "title": "Vnitřní kritik a Laskaváček",
    "title_en": "Inner critic and inner kind voice",
+   "category": "emoce",
    "image": "assets/img/25-22/img_2_big.jpg",
    "cs": {
     "content": "<p>Někdy jsme <strong>na sebe sakra přísní, nepříjemní a kritičtí. Náš vnitřní kritik přebírá otěže</strong> a někdy se můžeme cítit neschopní a špatní. Vyčítáme si věci, které jsme (ne)udělali a cítíme pocity viny za… (doplňme si sami). Dneska se proto zaměříme na to, abychom na sebe byli hodní a laskaví. Protože s laskavostí nejdál dojdeš, říká se. Dnešní tip #nekaslinasebe je o tom, být <strong>sám k sobě dnes alespoň na pár minut kamarádem.</strong> Kamarádem, který soucítí, vyslechne, je laskavý a hlavně nesoudí. Přijímá nás takového, jací jsme. A ne, <strong>nejsi neschopný/á ani špatný/á, to je jen ten tvůj vnitřní kritik</strong>, který přebírá otěže. Jdeme na to?</p>",
@@ -71,6 +99,7 @@
    "key": "tip-b521722a",
    "title": "Otevři okno a dýchej: středa",
    "title_en": "Open the window and breathe: Wednesday",
+   "category": "fyzicko",
    "image": "assets/img/24-05/img_3_big.jpg",
    "cs": {
     "content": "<p>Středeční tip #nekaslinasebe tě na chvíli zvedne od počítače a vytrhne tě z výkonnostního světa.</p>",
@@ -98,6 +127,7 @@
    "key": "tip-7d94b348",
    "title": "Zavři oči: čtvrtek",
    "title_en": "Close your eyes: Thursday",
+   "category": "fyzicko",
    "image": "assets/img/25-16/img_2_big.jpg",
    "cs": {
     "content": "<p>Čtvrteční tip je poměrně jednoduchý. Dnes si jen tak na chvilku zavři oči. Nic víc.</p>",
@@ -127,6 +157,7 @@
    "key": "tip-69bdfbb8",
    "title": "Osvěž se vodou",
    "title_en": "Refresh yourself with water",
+   "category": "fyzicko",
    "image": "assets/img/25-15/img_2_big.jpg",
    "cs": {
     "content": "<p>Páteční osvěžující tip pro tebe připravila má skvělá kolegyně, psycholožka Nikča, kterou můžeš najít na instagramu jako @psychokoutek. Tak si tip #nekaslinasebe užij a pořádně se osvěž.</p>",
@@ -156,6 +187,7 @@
    "key": "tip-d4a5bf0e",
    "title": "Vyraž do lesa: sobota",
    "title_en": "Go to the forest: Saturday",
+   "category": "fyzicko",
    "image": "assets/img/_template/img_6_big.jpg",
    "cs": {
     "content": "<p>Sobotní dobrovolný tip tě vytáhne ven. Je <strong>vědecky dokázáno, že procházky lesem mají pozitivní vliv na imunitní systém a mysl.</strong> V těle se množí buňky “zabíječi”, kteří přirozeně bojují s viry a bakteriemi. Tím se ti posiluje imunita. Chůze také napomáhá kreativitě a všímavosti. Snižuje stres, tlak, ovlivňuje náladu (emoce a pocity) a zlepšuje pozornost.</p>",
@@ -282,6 +314,7 @@
    "key": "tip-8e741335",
    "title": "Naplánuj si týden",
    "title_en": "Plan your week",
+   "category": "mentalko",
    "image": "assets/img/_template/img_1_big.jpg",
    "cs": {
     "content": "<p>Při pondělním tipu #nekaslinasebe si <strong>společně naplánujeme týden</strong>. Já vím. Někdy není úplně zábavné si sednout a sepsat si vše, co chceme stihnout v aktuálním týdnu. Náš mozek i tělo má plán rád. Protože <strong>když ví, co ho čeká, dokáže lépe odhadnout, kolik energie bude potřebovat</strong>. Takže tě dnes vyzívám, ať si k sobě vezmeš papír/notebook/Ipad a kalendář. Zkus si sepsat, co tě v následujícím týdnu čeká. <strong>Nezapomeň ani na odpočinek a zabookuj si v kalendáři rovnou čas i pro sebe.</strong></p>",
@@ -398,6 +431,7 @@
    "key": "tip-ea85fbbb",
    "title": "Jak se právě teď cítím? Úterý",
    "title_en": "How do I feel right now? Tuesday",
+   "category": "emoce",
    "image": "assets/img/25-17/img_2_big.jpg",
    "cs": {
     "content": "<p>Úterní tip #nekaslinasebe ti pomůže s emocemi. Dnes zkus <strong>vyměnit otázku “Jak se máš?”</strong> za <strong>“Jak se právě teď a tady cítím?”</strong>. Proč? Protože na otázku “Jak se máš” nejčastěji odpovídáme <strong>“Dobře. V pohodě. Ujde to. Nic moc. Špatně.” </strong>atd. Dnes se podíváš na to, co je doopravdy za tím “dobře, v pohodě, ujde to…”. Mozek neví, jak má pracovat s abstraktním slovem “dobře”. Mnohem lépe se mu pracuje s konkrétními emocemi, které má pojmenované. Protože když ví, jak se cítí, může lépe pochopit, co právě v danou chvíli potřebuje. Tak hurá na to.</p>",
@@ -431,6 +465,7 @@
    "key": "tip-dda4261e",
    "title": "Jak se právě teď cítím? Středa",
    "title_en": "How do I feel right now? Wednesday",
+   "category": "emoce",
    "image": "assets/img/24-06/img_3_big.jpg",
    "cs": {
     "content": "<p>Středeční tip #nekaslinasebe ti pomůže s emocemi. Dnes zkus <strong>vyměnit otázku “Jak se máš?”</strong> za <strong>“Jak se právě teď a tady cítím?”</strong>. Proč? Protože na otázku “Jak se máš” nejčastěji odpovídáme <strong>“Dobře. V pohodě. Ujde to. Nic moc. Špatně.” </strong>atd. Dnes se podíváš na to, co je doopravdy za tím “dobře, v pohodě, ujde to…”. Mozek neví, jak má pracovat s abstraktním slovem “dobře”. Mnohem lépe se mu pracuje s konkrétními emocemi, které má pojmenované. Protože když ví, jak se cítí, může lépe pochopit, co právě v danou chvíli potřebuje. Tak hurá na to.</p>",
@@ -465,6 +500,7 @@
    "key": "tip-21bebc19",
    "title": "Vyvážené jídlo: čtvrtek",
    "title_en": "Balanced food: Thursday",
+   "category": "fyzicko",
    "image": "assets/img/24-06/img_4_big.jpg",
    "cs": {
     "content": "<p>Při čtvrtečním tipu #nekaslinasebe se zaměříš na jednu z hlavních složek tvého <strong>SOS systému</strong> (<strong>S</strong>pánek,<strong>O</strong>dpočinek, <strong>S</strong>trava), a tou je <strong>strava</strong>. Vyvážené jídlo vyživuje nejen tělo, ale i náš mozek. Ovlivňuje naše myšlenky, emoce a celkovou energii. Tip pro tebe připravila psycholožka Nikča, ze známého instagramového profilu <strong><a href=\"https://www.instagram.com/psychokoutek/\">@psychokoutek</a></strong>. Nikčo, moc velké díky. Teď už hurá na to.</p>",
@@ -496,6 +532,7 @@
    "key": "tip-fe0244a9",
    "title": "Zkontroluj si baterky: pátek",
    "title_en": "Check your batteries: Friday",
+   "category": "fyzicko",
    "image": "assets/img/24-06/img_5_big.jpg",
    "cs": {
     "content": "<p>Při pátečním tipu #nekaslinasebe si <strong>zkontroluješ svou fyzickou a psychickou baterku</strong>. Dnes si můžeš zkusit vyšrafovat své baterky a zjistit, jak jsi na tom energeticky při konci pracovního týdne.</p>",
@@ -523,6 +560,7 @@
    "key": "tip-d2ed17ed",
    "title": "Reakce na emoce",
    "title_en": "Reacting to emotions",
+   "category": "emoce",
    "image": "assets/img/24-07/img_1_big.jpg",
    "cs": {
     "content": "<p>Emoce nám někdy dávají pěkně zabrat. Nebo se mýlím? Pojďme se dnes podívat na to, jak s nimi můžeme jednoduše pracovat. Někdy na emoci ihned reagujeme. Jsme nevrlí na ostatní. Reagujeme podrážděně nebo na druhého vyjedeme. U sebe samotných můžeme mít tendenci se emoci či nepříjemného pocitu vyhnout nebo se jím nechat pohltit. Prostě emoce raději nemít. Dneska si připomene jednu důležitou věc. <strong>Mezi akcí a reakcí je čas. Tak ho využij pro sebe. Někdy i po pár vteřinách přemýšlení se a zastavení se, reaguješ úplně jinak.</strong></p>",
@@ -568,6 +606,7 @@
    "key": "tip-99ccd25e",
    "title": "Potápěčský reflex",
    "title_en": "Diving reflex",
+   "category": "fyzicko",
    "image": "assets/img/24-07/img_2_big.jpg",
    "cs": {
     "content": "<p>Při dnešním tipu využiješ <strong>tzv. potápěčský reflex</strong>. Díky němu dojde <strong>k rychlému zklidnění těla i mysli</strong>. Potápečský reflex je přirození fyziologická reakce těla na ponoření se do studené vody. Studená voda stimuluje nervus vagus a aktivuje nervové buňky (tzv. cholinergní neurony). Vrátí tě do tzv. okna tolerance, které si můžeš přestavit jako stav optimální prožívání. Ve chvíli, kdy se nacházíme v okně, jsme schopni racionálně uvažovat, reflektovat a rozlišovat, dobře fungovat a rozhodovat se, aniž bychom se cítili ochromeni a zahlceni. Tip využij ve chvíli, kdy je toho na tebe moc, cítíš se zahlceně, v úzkosti atd. Tak hurá na to.</p>",
@@ -606,6 +645,7 @@
    "key": "tip-5c305421",
    "title": "Vytřep emoce jako zajíc",
    "title_en": "Shake it off like a hare",
+   "category": "fyzicko",
    "image": "assets/img/25-15/img_4_big.jpg",
    "cs": {
     "content": "<p>V dnešním tipu si zahrajeme na zajíce. <strong>Co udělá zajíc, když se vyleká?</strong> Uteče do bezpečí a oklepe se. Emoce mohou být někdy intenzivní a zahlcující. Často je nechceme, a tak od nich utíkáme, vyhýbáme se jim nebo se jimi necháváme pohltit. Když s emocí nepracuješ, pořád v tobě zůstává. <strong>Jak jí dostat ven? Vytřep ji</strong>, stejně jako když se oklepává zajíc. Tak hurá na to.</p>",
@@ -660,6 +700,7 @@
    "key": "tip-96a492b0",
    "title": "Za co jsi vděčný/á?",
    "title_en": "What are you grateful for?",
+   "category": "emoce",
    "image": "assets/img/24-07/img_4_big.jpg",
    "cs": {
     "content": "<p>Dnes se zamyslíš nad tím, co ti dělá radost a za co jsi vděčná/ý. Praktikování vděčnosti je jeden z návyků, který má dopad na naše psychické i fyzické zdraví. S čím ti vděčnost pomůže? <strong><a href=\"https://clinmedjournals.org/articles/ijda/international-journal-of-depression-and-anxiety-ijda-4-024.php?jid=ijda\">Snižuje depresi</a></strong>, <strong>zmírňuje úzkost,</strong> <strong><a href=\"https://www.researchgate.net/publication/335018983_Gratitude_and_health_An_updated_review\">zlepšuje krevní tlak</a></strong> <strong>a spánek.</strong> To jsou dostatečné důvody, nemyslíš? Tip pro tebe připravila psycholožka Nikča, ze známého instagramového profilu <strong><a href=\"https://www.instagram.com/psychokoutek/\">@psychokoutek</a></strong>. Děkujeme ti, Niky. Tak hurá na to.</p>",
@@ -692,6 +733,7 @@
    "key": "tip-fafcce82",
    "title": "Otevři okno a dýchej: pátek",
    "title_en": "Open the window and breathe: Friday",
+   "category": "fyzicko",
    "image": "assets/img/24-07/img_5_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe tě na chvíli zvedne od počítače a vytrhne tě z výkonnostního světa. Je pátek, tak se připrav na víkendový odpočinek už dnes.</p>",
@@ -720,6 +762,7 @@
    "key": "tip-b3c5272e",
    "title": "Vyraž do lesa",
    "title_en": "Go to the forest",
+   "category": "fyzicko",
    "image": "assets/img/24-07/img_6_big.jpg",
    "cs": {
     "content": "<p>Dobrovolný tip tě vytáhne ven. Je <strong>vědecky dokázáno, že procházky lesem mají pozitivní vliv na imunitní systém a mysl.</strong> V těle se množí buňky “zabíječi”, kteří přirozeně bojují s viry a bakteriemi. Tím se ti posiluje imunita. Chůze také napomáhá kreativitě a všímavosti. Snižuje stres, tlak, ovlivňuje náladu (emoce a pocity) a zlepšuje pozornost.</p>",
@@ -747,6 +790,7 @@
    "key": "tip-89e2579a",
    "title": "Zkontroluj si baterky: první tip týdne",
    "title_en": "Check your batteries: first tip of the week",
+   "category": "fyzicko",
    "image": "assets/img/24-08/img_1_big.jpg",
    "cs": {
     "content": "<p>Při prvním tipu #nekaslinasebe tohoto týdne si společně <strong>zkontrolujeme svou fyzickou a psychickou baterku</strong>. Dnes si můžeš zkusit vyšrafovat své baterky a zjistit, jak jsi na tom energeticky při startu nového týdne.</p>",
@@ -775,6 +819,7 @@
    "key": "tip-2351e405",
    "title": "Protáhni se: úterý",
    "title_en": "Stretch your body: Tuesday",
+   "category": "fyzicko",
    "image": "assets/img/24-08/img_2_big.jpg",
    "cs": {
     "content": "<p>Úterní tip #nekaslinasebe na protažení těla si pro nás připravila psycholožka Nikča ze známého instagramového profilu <strong><a href=\"https://www.instagram.com/psychokoutek/\">@psychokoutek</a></strong>. No jen ruku na srdce, <strong>jak často protahuješ své tělo, když sedíš za počítačem nebo u televize?</strong> Možná se ptáš \"Proč bych se měl/a protahovat?\" Při protažení těla <strong>přirozeně prohloubíš své dýchání. Dech pomáhá při regulaci emocí, myšlenek a napomáhá k lepšímu soustředění</strong>. Tak hurá na to.</p>",
@@ -807,6 +852,7 @@
    "key": "tip-5ce05759",
    "title": "Hudba jako lék",
    "title_en": "Music as medicine",
+   "category": "emoce",
    "image": "assets/img/24-08/img_3_big.jpg",
    "cs": {
     "content": "<p>Dnes pro tebe tip #nekaslinasebe připravila psycholožka Nikča ze známého instagramového profilu <strong><a href=\"https://www.instagram.com/psychokoutek/\">@psychokoutek</a></strong>. <strong><a href=\"https://www.apa.org/monitor/2013/11/music\">Hudba je lék</a></strong>, zmiňuje v článku APA (American Psychological association). Používá se dokonce i v psychoterapii pod názvem muzikoterapie. <strong><a href=\"https://www.sciencedirect.com/book/9780323485609/music-therapy-research-and-evidence-based-practice\">Mezi benefity</a></strong> patří lepší kongitivní funkce (myšlení, paměť, pozornost), menší podrážděnost, snížení úzkosti, zlepšení nálady a lepší kvalita života. Tak hurá na tvůj oblíbený song. Tancuj, relaxuj, lehni si na zem nebo si zavři si oči... a hlavně si to pořádně užij.</p>",
@@ -835,6 +881,7 @@
    "key": "tip-5f34fff5",
    "title": "Osvěž se vodou: pátek",
    "title_en": "Refresh yourself with water: Friday",
+   "category": "fyzicko",
    "image": "assets/img/24-08/img_5_big.jpg",
    "cs": {
     "content": "<p>Páteční osvěžující tip pro tebe připravila má skvělá kolegyně, psycholožka Nikča, kterou můžeš najít na instagramu jako <strong><a href=\"https://www.instagram.com/psychokoutek/\">@psychokoutek</a></strong>. Tak si tip #nekaslinasebe užij a pořádně se osvěž. Studie krásně naznačují, že lidé, kteří nepijí dostatek vody, mají větší náchylnost <strong><a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6147771/\">k depresím a úzkostem</a></strong> a naopak lidé, kteří pijí dostatečně jsou spokojenější, klidnější a šťastnější. Pitný režim má také vliv na emoce a naši náladu. Když <strong><a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3984246/\">nepijeme dostatečně, jsme neklidní, zahlcení a mnohem náchylnější být nespokojení</a></strong>.</p>",
@@ -862,6 +909,7 @@
    "key": "tip-0630eae2",
    "title": "Ozvi se někomu blízkému",
    "title_en": "Get in touch with someone close",
+   "category": "socialko",
    "image": "assets/img/24-09/img_2_big.jpg",
    "cs": {
     "content": "<p>Osamělost a izolace nám nedělá z dlouhodobého hlediska dobře. Naopak, být v kontaktu s lidmi kolem nás <strong><a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6125010/\">posiluje duševní zdraví</a></strong>. Jsme <strong>evolučně nastaveni být spolu</strong> a to, jestli jsme nebo nejsme v kontaktu s lidmi, ovlivňuje naše zdraví. Sociální opora a pocit spojení s druhým pomáhá držet zdravý body mass index, <strong><a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6125010/\">kontrolovat hladinu cukru v krci, snižuje depresivní sympromy</a></strong> a celkově působí na posílení našeho duševního zdraví. Právě na to se dnes zaměříš. Tip si pro nás připravila psycholožka Nikča ze známého instagramového profilu <strong><a href=\"https://www.instagram.com/psychokoutek/\">@psychokoutek</a></strong>. Děkujeme, Niky.</p>",
@@ -896,6 +944,7 @@
    "key": "tip-20fbc57e",
    "title": "Ukotvi se v přítomném okamžiku",
    "title_en": "Ground yourself in the present moment",
+   "category": "mentalko",
    "image": "assets/img/24-09/img_3_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe si pro nás připravila <strong>Veronika Čížková</strong>, kterou můžete znát ze skvělého <strong><a href=\"https://www.instagram.com/psychomat.cz/\">instagramového profilu zaměřeného na duševní zdraví</a></strong>. Verča ti vzkazuje: \"Mně osobně tip hodně <strong>pomáhá, když jsem ve stresu a lítají mi bláznivě myšlenky.</strong>\" Tak hurá na to.</p>",
@@ -924,6 +973,7 @@
    "key": "tip-9c8dfa80",
    "title": "Dopřej si kvalitní spánek",
    "title_en": "Get some good sleep",
+   "category": "fyzicko",
    "image": "assets/img/24-09/img_4_big.jpg",
    "cs": {
     "content": "<p>Spánek je základním pilíře zdraví. Jen si zkus představit, když se dobře vyspíš. Najednou je svět o něco lehčí a jednodušší. Emoce nelítají nahoru a dolů. Lépe se ti soustředí a pamatují věci. I přes to spánek často odkládáme. Tak dnes se na něj zaměř, prosím. Za tip #nekaslinasebe poděkuj psycholožce Nikče z <strong><a href=\"https://www.instagram.com/psychokoutek/\">@psychokoutku</a></strong>.</p>",
@@ -951,6 +1001,7 @@
    "key": "tip-3b4b9852",
    "title": "Jak se právě teď cítím?",
    "title_en": "How do I feel right now?",
+   "category": "emoce",
    "image": "assets/img/24-06/img_3_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe ti pomůže s emocemi. Dnes zkus <strong>vyměnit otázku “Jak se máš?”</strong> za <strong>“Jak se právě teď a tady cítím?”</strong>. Proč? Protože na otázku “Jak se máš” nejčastěji odpovídáme <strong>“Dobře. V pohodě. Ujde to. Nic moc. Špatně.” </strong>atd. Dnes se podíváš na to, co je doopravdy za tím “dobře, v pohodě, ujde to…”. Mozek neví, jak má pracovat s abstraktním slovem “dobře”. Mnohem lépe se mu pracuje s konkrétními emocemi, které má pojmenované. Protože když ví, jak se cítí, může lépe pochopit, co právě v danou chvíli potřebuje. Tak hurá na to.</p>",
@@ -980,6 +1031,7 @@
    "key": "tip-585c2246",
    "title": "Udělej něco jinak: nový týden",
    "title_en": "Do something differently: new week",
+   "category": "mentalko",
    "image": "assets/img/24-10/img_1_big.jpg",
    "cs": {
     "content": "<p>Nový týden je tu a s ním i tip #nekaslinasebe. Dneska to bude jednoduché. <strong>Zkusíš si udělat něco úplně jinak, než jsi na to zvyklá/ý.</strong> Proč? Často fungujeme <strong>na autopilota</strong>. Děláme věci tak, jak je známe a umíme. To je (někdy)v pořádku. Autopilot ti pomáhá nevynakládat tolik energie na známé a běžné věci. Někdy nás ale může zahnat do úzkých, a to když se cítíme zahlcení nebo když se nám fakt nic nechce a ztrácíme smysl. Tato jednoduchá technika tvůj mozek velmi rychle dokáže <strong>vytrhnout z fungování na autopilota a přepne ho do režimu přemýšlení a vrátí tě do přítomného okamžiku</strong>. Najednou pozoruješ a obdivuješ, co se děje právě teď a tady. Tak si to užij a vytrhni se na chvíli z dnešního rychlosvěta, stresíků a ztráty smyslu. Měnit věci můžeš jenom v přítomnosti, tak jí (nejen) dnes využij.</p>",
@@ -1013,6 +1065,7 @@
    "key": "tip-009e52ed",
    "title": "Čůrací tip",
    "title_en": "The pee break tip",
+   "category": "mentalko",
    "image": "assets/img/25-18/img_5_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip nekaslinasebe je velmi <strong>rychlý a jednoduchý</strong>. Tenhle tip #nekaslinasebe ti pomůže si uvědomit, kde se právě nacházíš ve svých myšlenkách a emocích (budoucnost, minulost) a rychle tě jednoduchým uvědoměním <strong>vrátí zpátky do přítomnosti</strong>v. Protože jak jsme si řekli u prvního tipu. To, co můžeš změnit, se nachází <strong>teď a tady</strong>. Tak hurá na tip.</p>",
@@ -1048,6 +1101,7 @@
    "key": "tip-973a9c37",
    "title": "Přidej si zeleninu",
    "title_en": "Add some vegetables",
+   "category": "fyzicko",
    "image": "assets/img/24-10/img_3_big.jpg",
    "cs": {
     "content": "<p>Dnešní zelený tip nekaslinasebe si pro nás připravila výživová specialistka <strong><a href=\"https://www.instagram.com/marketgajdosova/\">Markéta Gajdošová</a></strong>. <strong>Zelenina je základním stavebním kamenem zdravého stravování</strong>. Je bohatá na vitamíny, minerální látky a vlákninu, které <strong>podporují naše zdraví a pomáhají předcházet chronickým nemocem</strong>. Přidávání zeleniny do jídelníčku může být jednodušší, než si myslíš, a existuje mnoho kreativních způsobů, jak toho dosáhnout. Pojďme na to. Markét, velké díky za tip.</p>",
@@ -1083,6 +1137,7 @@
    "key": "tip-bf15c4e9",
    "title": "Zkontroluj si baterky: konec týdne",
    "title_en": "Check your batteries: end of the week",
+   "category": "fyzicko",
    "image": "assets/img/24-10/img_5_big.jpg",
    "cs": {
     "content": "<p>Při dnešním tipu #nekaslinasebe si společně <strong>zkontrolujeme svou fyzickou a psychickou baterku</strong>. Dnes si můžeš zkusit vyšrafovat své baterky a zjistit, jak jsi na tom energeticky při konci týdne a začátku víkendu.</p>",
@@ -1111,6 +1166,7 @@
    "key": "tip-7344b7a4",
    "title": "Musím, měl/a bych, chci",
    "title_en": "Must, should, want",
+   "category": "mentalko",
    "image": "assets/img/25-16/img_5_big.jpg",
    "cs": {
     "content": "<p>Kolik máš každý den věcí, o kterých si řekneš, že je <strong>musíš nebo měl(a) bys udělat?</strong> Jak moc se ti do takových věcí chce? Většinou do těhle věcí <strong>moc chuť nemáme</strong> a pak jsou z toho právě ty úkoly, které se zbytečně dlouho <strong>vlečou a berou nám energii</strong>. Proti tomu, když <strong>něco sami chceme, tak máme mnohem větší motivaci a chuť danou věc udělat</strong>. Tenhle tip #nekaslinasebe ti pomůže najít větší lehkost a energii v každodenních věcech a uvědomit si, co vlastně děláš, protože sám/sama chceš a do čeho se nutíš a možná vůbec dělat nemusíš. Tip si pro nás připravila <strong><a href=\"https://www.instagram.com/nobuco.cz/\">Mgr. Jiřina Karasová</a></strong>, která studuje doktorské studium na MUNI a zabývá se výzkumem našich potřeb a efektivní komunikací. Moc díky, Jiřko.</p>",
@@ -1142,6 +1198,7 @@
    "key": "tip-72dd2c4b",
    "title": "Otevři okno a dýchej",
    "title_en": "Open the window and breathe",
+   "category": "fyzicko",
    "image": "assets/img/24-14/img_4_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe tě na chvíli zvedne od počítače a vytrhne tě z výkonnostního světa.</p>",
@@ -1170,6 +1227,7 @@
    "key": "tip-691c5bcb",
    "title": "Vědomý šálek",
    "title_en": "A mindful cup",
+   "category": "mentalko",
    "image": "assets/img/24-12/img_1_big.jpg",
    "cs": {
     "content": "<p>Dnešní #nekaslinasebe tip ti pomůže <strong>na chvíli trochu zpomalit</strong>. V dnešní době máme kolem sebe každý den spousty podnětů – ať už doma, v práci, na internetu, na sociálních sítích. Jak často si <strong>během dne řekneš, že spěcháš nebo nestíháš?</strong> Lehko se nám ve spěchu stane, že se oddálíme sami od sebe a někdy ani nevíme, jak ten den vlastně uběhnul. S tím si můžeme (nejen) dnes pomoct. Můžeme se během dne vědomě zastavit, ať už na kratší nebo delší chvilku, abychom se vrátili na chvíli sami k sobě a ten spěch a chaos trochu zrestartovali. Bonusem je, že takové <strong>zastavení prokazatelně pomáhá snižovat stres, zlepšuje pozornost a náladu.</strong> Tak jdem na to?</p>",
@@ -1198,6 +1256,7 @@
    "key": "tip-9b4deba9",
    "title": "Zvedni se ze židle",
    "title_en": "Get up from your chair",
+   "category": "fyzicko",
    "image": "assets/img/24-12/img_2_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe tě <strong>zvedne ze židle</strong>. Tip pro tebe připravila absolventka Bc studia psychologie, Nikča, ze známého instagramového profilu <strong><a href=\"https://www.instagram.com/psychokoutek/\">@psychokoutek</a></strong>. Nikčo, moc velké díky. Teď se zvedej a jdi se projít.</p>",
@@ -1226,6 +1285,7 @@
    "key": "tip-2247ffe1",
    "title": "Uvolni se dotekem dlaní",
    "title_en": "Relax with the touch of your palms",
+   "category": "fyzicko",
    "image": "assets/img/24-17/img_4_big.jpg",
    "cs": {
     "content": "<p>S dnešním tipem #nekaslinasebe se můžeš <strong>hluboce uvolnit a zregenerovat</strong>. Doteky dlaní na určitých místech spolu s dechem přináší pocity bezpečí, podpory a odpočinku. Tip pro tebe připravila <strong>psycholožka Bára Vavřichová</strong>, ze známého instagramového profilu <strong><a href=\"https://www.instagram.com/selfcare_liska/\">selfcare_liska</a></strong>.</p>",
@@ -1254,6 +1314,7 @@
    "key": "tip-5f1baec9",
    "title": "Zavři oči",
    "title_en": "Close your eyes",
+   "category": "fyzicko",
    "image": "assets/img/24-12/img_5_big.jpg",
    "cs": {
     "content": "<p>Dněšní tip #nekaslinasebe je poměrně jednoduchý. Dnes si jen tak na chvilku zavři oči. Nic víc.</p>",
@@ -1282,6 +1343,7 @@
    "key": "tip-6ccd6415",
    "title": "Strážce brány",
    "title_en": "The gatekeeper",
+   "category": "mentalko",
    "image": "assets/img/25-14/img_4_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe tě naučí zachytit a <strong>uvědomit si (nejen) kritické myšlenky a emoce</strong>. Proč zachycovat kritické a nepříjemné myšlenky? Stručná odpověď je, že <strong>negativní posuzování a kritizování sebe, ostatních nebo věcí kolem tebe, ti může často zesílit tvé nepříjemné emoce</strong>. Dnešní tip #nekaslinasebe má pouze jednu variantu, kterou si můžeš udělat za 1 min, 5 min nebo 15 minut. To nechám na tobě.</p>",
@@ -1317,6 +1379,7 @@
    "key": "tip-24657a79",
    "title": "Mluv konkrétně",
    "title_en": "Be specific",
+   "category": "mentalko",
    "image": "assets/img/24-13/img_3_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe tě <strong>vytrhne z abstraktního, obecného a nic neříkajícího komunikačního světa</strong>, který tě často může <strong>zavést k nepříjemným emocím, myšlenkám a kritizování</strong>. Každý týden se nejen na psychoterapiích setkávám s tím, že někdy hodnotíme a posuzujeme lidi, věci či dění v nás nebo kolem nás dost vágně. <strong>“Mám se zle. Tohle je fakt blbý. Jsem divná. Jsem zlá. Tohle je fakt špatný.”</strong> Tyhle soudy a nálepky nejsou konkrétní a neposkytují užitečné informace. <strong>Dnes buď konkrétní.</strong></p>",
@@ -1344,6 +1407,7 @@
    "key": "tip-4c639559",
    "title": "Vyhoď to z hlavy",
    "title_en": "Throw it out of your head",
+   "category": "mentalko",
    "image": "assets/img/24-13/img_5_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe ti pomůže <strong>vyhodit a zbavit se toho, co nepotřebuješ a nechceš tahat na svých bedrech. </strong>Někdy se až moc zamotáme v naší hlavě, v myšlenkách a emocích. Přemítáme nad nimi a dostáváme se do začarovaných kruhů, ze kterých nevíme, jak ven. <strong>Znáš to taky?</strong> Já jo. Právě proto si dneska zkusíme jednoduché cvičení, jak s myšlenkami a emocemi pracovat.</p>",
@@ -1376,6 +1440,7 @@
    "key": "tip-599a8148",
    "title": "Protáhni se",
    "title_en": "Stretch your body",
+   "category": "fyzicko",
    "image": "assets/img/24-16/img_2_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe na protažení těla si pro nás připravila psycholožka Nikča ze známého instagramového profilu <strong><a href=\"https://www.instagram.com/psychokoutek/\">@psychokoutek</a></strong>. No jen ruku na srdce, <strong>jak často protahuješ své tělo, když sedíš za počítačem nebo u televize?</strong> Možná se ptáš \"Proč bych se měl/a protahovat?\" Při protažení těla <strong>přirozeně prohloubíš své dýchání. Dech pomáhá při regulaci emocí, myšlenek a napomáhá k lepšímu soustředění</strong>. Tak hurá na to.</p>",
@@ -1405,6 +1470,7 @@
    "key": "tip-cd4cd775",
    "title": "Ranní sluníčko",
    "title_en": "Morning sun",
+   "category": "fyzicko",
    "image": "assets/img/24-17/img_1_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe tě podpoří v <strong>nastartování se ranním sluníčkem</strong>. Vystavení se sluníčku na pár minut má skvělé účinky na naše <strong><a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6751071/\">fyzické i psychické zdraví</a></strong>. Postará se nám o to malinká struktura v našem mozku “suprachiasmatic nuclei”, která má na starost cirkadiánní rytmy. Je to párová struktura v našem hypothalamu. Přezdívá se jí “central master-clock”. Ta se poté postará o to, že se ti <strong>zlepší nálada, emoce a pozornost. Světlo přímo ovlivňuje naši náladu, spánek, naši schopnost probudit se a soustředit se, hladiny hormonů, imunitu a naši schopnost zvládat stres.</strong> Je to opět jeden z “nástrojů”, které ti pomůžou k lepšímu fungování, ať už fyzicky, tak i psychicky. Tak si to užij.</p>",
@@ -1433,6 +1499,7 @@
    "key": "tip-39f2be8f",
    "title": "Vyměň ALE za A",
    "title_en": "Swap BUT for AND",
+   "category": "socialko",
    "image": "assets/img/24-15/img_2_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe je docela jednoduchý na přečtení, trošku záludný na provedení. Dneska bude tvým úkolem se <strong>nachytat při tom, jak k sobě a s ostatními mluvíš.</strong> Nejen na psychoterapiích se setkávám s tím, že často něco řekneme a chvilku poté použijeme slovíčko <strong>ALE</strong> a pěkně si to shodíme. “Bylo to super, ale dneska už se necítím tak dobře. Dobrá práce, <strong>ALE</strong> máš na víc.” Proč se zkusit vyhnout používání slova <strong>ALE</strong>? <strong>ALE</strong> může působit na někoho útočně a ihned je dostat do obranné pozice. Výroky s <strong>ALE</strong> samozřejmě přicházejí přirozeně. Někdy mohou ublížit pracovnímu prostředí, našemu vztahu nebo podvědomí. Je to v tom, jak k sobě a k ostatním mluvíš. Tak pozor na to! Používání slov <strong>A</strong> versus <strong>ALE</strong> je jedním z nejefektivnějších nástrojů, které používám se svými klienty. Může to postupně změnit způsob, jak o sobě přemýšlíš a jak komunikuješ s ostatními. Jednoduše řečeno, slovo <strong>ALE zpochybňuje cokoli, co mu předchází, a může vytvářet pocit, že se musíme bránit. </strong> Místo toho použití <strong>A vytváří efektivnější a nedefenzivní konverzaci. A</strong> poskytuje přímější a konstruktivnější zpětnou vazbu a zároveň <strong>validuje pocity ostatních.</strong> Použití slova  A ti umožňuje sdílet svůj názor, aniž bys odmítal pocity a potřeby ostatních.</p>",
@@ -1463,6 +1530,7 @@
    "key": "tip-1e27067b",
    "title": "Udělej něco jinak",
    "title_en": "Do something differently",
+   "category": "mentalko",
    "image": "assets/img/24-15/img_3_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe bude jednoduchý. <strong>Zkusíš si udělat něco úplně jinak, než jsi na to zvyklá/ý.</strong> Proč? Často fungujeme <strong>na autopilota</strong>. Děláme věci tak, jak je známe a umíme. To je (někdy)v pořádku. Autopilot ti pomáhá nevynakládat tolik energie na známé a běžné věci. Někdy nás ale může zahnat do úzkých, a to když se cítíme zahlcení nebo když se nám fakt nic nechce a ztrácíme smysl. Tato jednoduchá technika tvůj mozek velmi rychle dokáže <strong>vytrhnout z fungování na autopilota a přepne ho do režimu přemýšlení a vrátí tě do přítomného okamžiku</strong>. Najednou pozoruješ a obdivuješ, co se děje právě teď a tady. Tak si to užij a vytrhni se na chvíli z dnešního rychlosvěta, stresíků a ztráty smyslu. Měnit věci můžeš jenom v přítomnosti, tak jí (nejen) dnes využij.</p>",
@@ -1490,6 +1558,7 @@
    "key": "tip-885ba685",
    "title": "Zkontroluj si baterky",
    "title_en": "Check your batteries",
+   "category": "fyzicko",
    "image": "assets/img/24-15/img_4_big.jpg",
    "cs": {
     "content": "<p>Při dnešním tipu #nekaslinasebe si společně <strong>zkontrolujeme svou fyzickou a psychickou baterku</strong>. Dnes si můžeš zkusit vyšrafovat své baterky a zjistit, jak jsi na tom energeticky.</p>",
@@ -1517,6 +1586,7 @@
    "key": "tip-b5005bc1",
    "title": "Osvěž se vodou: ranní sprcha",
    "title_en": "Refresh yourself with water: morning shower",
+   "category": "fyzicko",
    "image": "assets/img/24-15/img_5_big.jpg",
    "cs": {
     "content": "<p>Dnešní osvěžující tip pro tebe připravila má skvělá kolegyně, psycholožka Nikča, kterou můžeš najít na instagramu jako @psychokoutek. Tak si tip #nekaslinasebe užij a pořádně se osvěž.</p>",
@@ -1544,6 +1614,7 @@
    "key": "tip-33831b9a",
    "title": "Přibliž se příjemným emocím",
    "title_en": "Move closer to pleasant emotions",
+   "category": "emoce",
    "image": "assets/img/24-19/img_4_big.jpg",
    "cs": {
     "content": "<p>V tipu #nekaslinasebe se dnes podíváme na to, jak se <strong>příblížit příjemným, někdy nazývaným pozitivním, emocím</strong>. Kdo mě už znáte, já nerada rozděluji emoce na dobré/špatné, pozitivní/negativní. Emoce jsou emoce, tečka. Proto budu používat rozdělení příjemné a nepříjemné. <strong>Často víme, co máme dělat, abychom se cítili příjemně.</strong> Víme, co nám pomáhá, akorát to často neděláme. Víme, že bychom měli jít na procházku, jenže nemáme chuť. Víme, že kdybychom praktikovali XY, cítili bychom se lépe. Kolikrát ti takové myšlenky prolítly hlavou? <strong>Kéž by se mi chtělo a měl/a bych motivaci. Často věříme, že musíme mít chuť nebo touhu dělat něco, než to uděláme. </strong>Když se nám do něčeho nechce, tak to dělat nemůžeme. Určitě jsi někdy takové chvíli zažil/a. Dneska ti rozbořím představu, že když ti chybí motivace, tak bys to dělat neměl/a. Zvlášť, když máš špatnou náladu, nebo problémy s různými emocemi - úzkostí, hněvem, lítostí atd. Nemůžeš čekat, až budeš mít motivaci nebo chuť. Do aktivity/práce se ti nebude chtít. <strong>Často se ti zalíbí až teprve poté, co se do ní vrhneš a začneš jí dělat.</strong> Tak pojďme na to.</p>",
@@ -1573,6 +1644,7 @@
    "key": "tip-9393ade5",
    "title": "Laskavost k sobě i k druhým",
    "title_en": "Kindness to yourself and others",
+   "category": "emoce",
    "image": "assets/img/24-16/img_4_big.jpg",
    "cs": {
     "content": "<p>Znáš přísloví \"s laskavostí nejdál dojdeš?\" Dneska se na laskavost k sobě i k druhým podíváme. <strong>Někdy na sebe umíme být dost tvrdí a přísní. Kritizujeme se za naše nedokonalosti, chyby a další věci, co se nám nepovedly, co jsme (ne)udělaly. </strong>Náš vnitřní kritik zesiluje. Ruku na srdce, kdy naposledy tvůj vnitřní kritik něco hlásal? Dneska ho trošku omezíš a postavíš proti němu laskavost. Tak hurá na to.</p>",
@@ -1600,6 +1672,7 @@
    "key": "tip-bf6432ae",
    "title": "Vědomé jedení",
    "title_en": "Mindful eating",
+   "category": "fyzicko",
    "image": "assets/img/24-16/img_5_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe si pro tebe připravila výživová specialistka <strong><a href=\"https://www.instagram.com/marketgajdosova/\">Markéta Gajdošová</a></strong>. O čem je? <strong>O jídle a emocích</strong>. Vědomé jedení je o tom být plně přítomen při jídle a všímat si všech aspektů jídla. Tímto způsobem můžeme lépe vnímat chutě, vůně a textury jídla, což nám pomáhá lépe si jídlo užít a zároveň optimálně regulovat množství, které sníme.</p>",
@@ -1627,6 +1700,7 @@
    "key": "tip-8964595f",
    "title": "Dvě emoce najednou",
    "title_en": "Two emotions at once",
+   "category": "emoce",
    "image": "assets/img/25-22/img_5_big.jpg",
    "cs": {
     "content": "<p>S tipem #nekaslinasebe se dnes podíváme na emoce. <strong>\"Už sis někdy vyčítal/a, že se nějak cítíš? Říkal/a sis, proboha, takhle bych se něměl/a cítit. Je se mnou něco špatně.\"</strong> Na terapiích se mi občas stává, že přichází klient s tím, že se cítí třeba natěšený a zároveň úzkostný. Nebo se třeba cítí radostně a zároveň smutně. \"Tak bych se přeci cítit neměla.\", slýchávám. Dnes se společně podíváme na to, čemu se říká <strong>\"dualita prožívání\".</strong> Co to znamená? Je to v podstatě hrozně jednoduché. Dualita prožívání znamená, že <strong>dva zdánlivě protichůdné pocity spolu mohou koexistovat v jednu danou chvíli. Navzájem se nevylučují ani neodmítají.</strong> Je tedy naprosto v pořádku se cítit provinile a zároveň optimisticky, naštvaně a zároveň vděčně. Příště, až budeš cítit více (možná pro tebe protichůdných) emocí najednou, nezapomeň, že je to v pořádku. Vzpomeň si na tip #nekaslinasebe a na dualitu prožívání. Teď už bylo edukace dost, pojď na dnešní tip #nekaslinasebe.</p>",
@@ -1661,6 +1735,7 @@
    "key": "tip-4de0d755",
    "title": "Udělej něco jinak: jednoduše",
    "title_en": "Do something differently: keep it simple",
+   "category": "mentalko",
    "image": "assets/img/25-22/img_4_big.jpg",
    "cs": {
     "content": "<p>Dneska to bude jednoduché. <strong>Zkusíš si udělat něco úplně jinak, než jsi na to zvyklá/ý.</strong> Proč? Často fungujeme <strong>na autopilota</strong>. Děláme věci tak, jak je známe a umíme. To je (někdy)v pořádku. Autopilot ti pomáhá nevynakládat tolik energie na známé a běžné věci. Někdy nás ale může zahnat do úzkých, a to když se cítíme zahlcení nebo když se nám fakt nic nechce a ztrácíme smysl. Tato jednoduchá technika tvůj mozek velmi rychle dokáže <strong>vytrhnout z fungování na autopilota a přepne ho do režimu přemýšlení a vrátí tě do přítomného okamžiku</strong>. Najednou pozoruješ a obdivuješ, co se děje právě teď a tady. Tak si to užij a vytrhni se na chvíli z dnešního rychlosvěta, stresíků a ztráty smyslu. Měnit věci můžeš jenom v přítomnosti, tak jí (nejen) dnes využij.</p>",
@@ -1689,6 +1764,7 @@
    "key": "tip-e43475e3",
    "title": "Zavři oči: senzorický odpočinek",
    "title_en": "Close your eyes: sensory rest",
+   "category": "fyzicko",
    "image": "assets/img/24-17/img_5_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip je poměrně jednoduchý. Dnes si jen tak na chvilku zavři oči. Nic víc. Říkáme tomu senzorický odpočinek.</p>",
@@ -1717,6 +1793,7 @@
    "key": "tip-0895e6d7",
    "title": "Tři Já: změny nálad",
    "title_en": "Three selves: mood swings",
+   "category": "emoce",
    "image": "assets/img/25-14/img_5_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe bude (jak jinak) opět o emocích. Čím dál tím častěji na terapiích slýchávám, že máme <strong>výkyvy nálad a emocí</strong>. Pojďme se dnes podívat na to, jak s tím můžeme velmi jednoduše a efektivně pracovat. Pokud máme problémy s regulováním svých emocí, často jednáme z pozice emočního já. Co to znamená? Máme <strong>3 způsoby myšlení: Emoční Já, Racionální Já a Moudré Já (Linehan, 1993)</strong>. Když myslíme na základě <strong>Emočního Já</strong>, chováme se podle našich emocí. Naše emoce ovládají to, co děláme a diktují nám. Jenom reagujeme, nepřemýšlíme, jak bychom rádi reagovali nebo co nám dlouhodobě pomáhá být spokojenější. Nejednáme na základě našich hodnot a zásad. <strong>Racionální Já</strong> na druhou stranu nedbá na napojení na své pocity. Vše si důkladně promyslíme, analyzujeme, zvažujeme a jsme v hlavě. Emoce ignorujeme a opomínáme. Používáme rozum a fakta. <strong>Moudré Já je rovnováha mezi Emočním Já a Racionálním Já</strong>. Řídíme se intuicí a prozkoumáváme, co je z dlouhodobého hlediska v našem nejlepším zájmu. Jednáme na základě našich hodnot a zásad. Moudré Já je velmi moudré. Dává v úvahu, co si o situaci myslíme, jaké v nás vyvolává pocity a jaké důsledky bude mít naše jednání.</p>",
@@ -1751,6 +1828,7 @@
    "key": "tip-ec9930d8",
    "title": "Co se skrývá za hněvem",
    "title_en": "What hides behind anger",
+   "category": "emoce",
    "image": "assets/img/24-19/img_2_big.jpg",
    "cs": {
     "content": "<p>Dnes s tipem #nekaslinasebe prozkoumáme, co se doopravdy <strong>skrývá za tvým naštváním nebo hněvem.</strong> Zjistíš, jaký pocit hněvu nebo naštvanosti předchází. Možná si teď říkáš:<strong> \"K čemu mi to, Terko, bude?\"</strong> No přeci k lepšímu zvládání emocí. Někdy nad nimi ztrácíme kontrolu a neuvědomujeme si, co např. hněvu nebo naštvanosti opravdu předchází. Když zjistíme, co je opravdu za ním, <strong>zlepšíme se v práci s emocemi a můžeme poodhalit, co v danou chvíli potřebujeme. Navíc můžeme zjistit, co a jak udělat přístě jinak tak, abychom hned nevybouchli </strong>(na sebe nebo na ostatní). Tak jdeme na to?</p>",
@@ -1782,6 +1860,7 @@
    "key": "tip-217b711a",
    "title": "Zavři oči: sedm druhů odpočinku",
    "title_en": "Close your eyes: seven kinds of rest",
+   "category": "fyzicko",
    "image": "assets/img/24-05/img_4_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe je poměrně jednoduchý. Dnes si jen tak na chvilku zavři oči. Nic víc.</p>",
@@ -1809,6 +1888,7 @@
    "key": "tip-46910a95",
    "title": "Osvěž se vodou: s Nikčou",
    "title_en": "Refresh yourself with water: with Nikča",
+   "category": "fyzicko",
    "image": "assets/img/24-08/img_5_big.jpg",
    "cs": {
     "content": "<p>Dnešní osvěžující tip #nekaslinasebe pro tebe připravila má skvělá kolegyně, psycholožka Nikča, kterou můžeš najít na instagramu jako <strong><a href=\"https://www.instagram.com/psychokoutek/\">@psychokoutek</a></strong>. Tak si tip #nekaslinasebe užij a pořádně se osvěž. Studie krásně naznačují, že lidé, kteří nepijí dostatek vody, mají větší náchylnost <strong><a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6147771/\">k depresím a úzkostem</a></strong> a naopak lidé, kteří pijí dostatečně jsou spokojenější, klidnější a šťastnější. Pitný režim má také vliv na emoce a naši náladu. Když <strong><a href=\"https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3984246/\">nepijeme dostatečně, jsme neklidní, zahlcení a mnohem náchylnější být nespokojení</a></strong>.</p>",
@@ -1836,6 +1916,7 @@
    "key": "tip-e184b070",
    "title": "Otevři okno a dýchej: vyčisti si hlavu",
    "title_en": "Open the window and breathe: clear your head",
+   "category": "fyzicko",
    "image": "assets/img/24-07/img_5_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe tě na chvíli zvedne od počítače a vytrhne tě z výkonnostního světa, uvolní mysl a zvedne ze židle.</p>",
@@ -1864,6 +1945,7 @@
    "key": "tip-ed7d3249",
    "title": "Nech práci v práci",
    "title_en": "Leave work at work",
+   "category": "mentalko",
    "image": "assets/img/25-17/img_5_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe ti pomůže nechat práci v práci. Často nejen na terapiích, ale i v osobním životě slýchávám, že máme <strong>v hlavě práci 24/7</strong>. Obáváme se, přemýšlíme o ní a i když jsme doma nebo si můžeme odpočinout, tak se jí zabýváme. <strong>Co musím zítra udělat? Co jsem ještě nedodělal/a?</strong> Znáte to taky? Já jo. Pojďme si ukázat jednoduchou techniku 4:55 drill, která nás může <strong>zachránit před hodinami stresu a zahlcením v hlavě</strong>. Pravidelné zapojení techniky 4:55 drill umožní odpočinek a využití nepracovního času pro sebe, svou rodinu nebo kamarády. Dnes má tip #nekaslinasebe pouze 2 varianty. Tak jdeme na to?</p>",
@@ -1896,6 +1978,7 @@
    "key": "tip-e36f0416",
    "title": "Když se mi nechce: motivace",
    "title_en": "When I don't feel like it: motivation",
+   "category": "mentalko",
    "image": "assets/img/25-17/img_4_big.jpg",
    "cs": {
     "content": "<p><strong>Motivace.</strong> Problém dnešní doby? Dnešní svět nám ukazuje ideálního nadčlověka, který dělá, co chce, našel smysl svého života a je vždy motivován. K tomu ještě dobře vypadá, každý den cvičí a pracuje online z pláže. Je tomu opravdu tak? Co když se dostaneme do bodu, kdy neděláme něco, co nám dlouhodobě prospívá? Co když se nám v daný moment vůbec nechce? <strong>V motivaci se na emoce a myšlenky nespoléhejme. Až přijde motivace nefunguje. </strong> Na terapiích slýchávám: Počkám, až na to budu mít chuť. Až se mi bude chtít. Vím, že by mi třeba procházka náladu zlepšila. Když mě to nebaví. <strong>Musí mě to bavit ještě předtím, než začnu. NEMUSÍ!</strong> Čekáme a čekáme na motivaci. Vítejme v začarovaném kruhu, kdy motivace ne a ne přijít. Říkám si, <strong>kde jsme vzali představu, že když nám chybí motivace, tak bychom věci neměli dělat?</strong> Obzvlášť, když máme špatnou náladu, prožíváme úzkosti nebo jsme skleslí a naštvaní? <strong>Nečekejme až budeme mít na věci chuť. Často se nám zalíbí teprve až se do nich pustíme. </strong>Motivace přijde vprůběhu činnost.</p>",
@@ -1931,6 +2014,7 @@
    "key": "tip-a651b966",
    "title": "Tři Já: emoční, racionální a moudré",
    "title_en": "Three selves: emotional, rational and wise",
+   "category": "emoce",
    "image": "assets/img/25-12/img_4_big.jpg",
    "cs": {
     "content": "<p>Každý z nás máme <strong>3 já - emoční, racionální a moudré</strong>. Když myslíme na základě <strong>emočního já (EJ), chováme a jednáme na základě našich emocí.</strong> Pokud jednáme na základě EJ, je pro nás mnohem náročnější zvážit důsledky našeho jednání. Dokonce i příjemné emoce nás někdy mohou zahnat do úzkých. Možná si pamatujeme na situaci, kdy jsme se cítili fajn a naslibovali druhým hory doly nebo si naplánovali, co vše zítra nebo v týdnu chceme udělat. U <strong>racionálního já (RJ) emoce ignorujeme a odsouváme na druhou kolej.</strong> Než něco uděláme, vše důkladně promyslíme v hlavě. Analyzujeme, přemýšlíme, zvažujeme a overthinkujeme. Přemítáme nad možnými scénáři, co vše se může stát, když… Používáme rozum a fakta. Když převládne pouze RJ, obvykle neprožíváme emoce. Pokud ano, jsou slabé, málo intenzívní a snadno se dají opomenout. <strong>Moudré já můžeme přirovnat k naší intuici a rovnováze mezi emočním a racionálním já.</strong> Prozkoumáváme a bereme v úvahu, co je z dlouhodobého hlediska v našem nejlepších zájmu. Jednáme na základě svých hodnot, zásad a potřeb. Moudré já je natolik moudré, že dává v úvahu, co si o situaci myslíme, jaké pocity a emoce v nás situace vyvolává a jaké důsledky bude mít naše jednání. Až poté se rozhodujeme. Hlas moudrého já nám připomíná, že nejsme vydáni na pospas svým emocím. Můžeme rozhodnout, co uděláme. Jak s nimi efektivně pracovat? Pojďme na to.</p>",
@@ -1962,6 +2046,7 @@
    "key": "tip-2aef72da",
    "title": "Malé věci pro vztahy",
    "title_en": "Small things for relationships",
+   "category": "socialko",
    "image": "assets/img/24-30/img_5_big.jpg",
    "cs": {
     "content": "<p>Někdy se stane, že je toho na nás hodně, nemáme moc času nebo se nám prostě a jednoduše nechce. <strong>Co když ale trpí naše vztahy?</strong> Někdy máme představu, že <strong>musíme udělat velké věci na starání se o ně.</strong> Měla bych s ním trávit více času. Měl bych na tebe jen 5 minut, tak to nechme na jindy. Jsem fakt vyšťavená, můžeme se sejít jindy? Je to opravdu tak? Psycholožka a doktorka Susan David upozorňuje na <strong>tzv. mikro momenty</strong>, díky kterým se o své vztahy můžeme starat každý den. Už jsme opět u mikro momentů a odpočinku.</p>",
@@ -1992,6 +2077,7 @@
    "key": "tip-8206a3b6",
    "title": "Vnitřní pozorovatel",
    "title_en": "Inner observer",
+   "category": "mentalko",
    "image": "assets/img/25-21/img_4_big.jpg",
    "cs": {
     "content": "<p>Když ke mě lidé přicházejí na terapii, často se <strong>chtějí nepříjemných pocitů a myšlenek zbavit.</strong> Říkají, že nechtějí mít úzkosti, strachy a že se chtějí cítit dobře. Chtějí, abych jim dala <strong>zaručené techniky a metody, které zafungují.</strong> Já jim odpovídám, že jim tady klidně vyjmenuji 10 metod a technik, a že je zároveň možné, že se nic moc dlouhodobě nezmění. Proč? Protože jsme si nezmapovali, co se opravdu děje. Jen <strong>hasíme požár. Nevíme ale, jak je rozsáhlý, kde začal a hlavně, jestli nám ho něco náhodou neudržuje.</strong> Dnešní tip #nekaslinasebe bude o něčem, co máme všichni z nás dostupné - uvědomění. Tzv. fáze mapování. Já ji ráda říkám <strong>fáze detektiva</strong>. Jedna z nejúčinnějších metod, jak se vytrhnout z myšlenek a emocí, které (ne)chceme.</p>",
@@ -2025,6 +2111,7 @@
    "key": "tip-b16bf17b",
    "title": "Nedělej nic",
    "title_en": "Do nothing",
+   "category": "mentalko",
    "image": "assets/img/24-27/img_2_big.jpg",
    "cs": {
     "content": "<p>Dneska <strong>nebudeme nic dělat.</strong> Ruku na srdce, kolikrát na sebe tlačíme, jak něco musíme a jak bychom měli, protože... Dneska budeme chvíli lelkovat aneb nic nedělat. Kdybychom si to náhodou měli tendenci vyčítat, jako dělám někdy i já sama, tak dnes nemusíme. Dneska nic nedělej \"na Terku\", na mě. <strong>Klidně \"obviňme mě\", že jsem nám nic nedělání dala jako dnešní tip. </strong></p>",
@@ -2052,6 +2139,7 @@
    "key": "tip-fb9dbfd2",
    "title": "Zavři oči: jen na chvilku",
    "title_en": "Close your eyes: just for a moment",
+   "category": "fyzicko",
    "image": "assets/img/25-13/img_3_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip je poměrně jednoduchý. Dnes si jen tak na chvilku zavři oči. Nic víc.</p>",
@@ -2081,6 +2169,7 @@
    "key": "tip-e3548555",
    "title": "Technika 54321",
    "title_en": "The 54321 technique",
+   "category": "mentalko",
    "image": "assets/img/24-28/img_2_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe bude o dechu a zpřítomnění se. Naše dny mohou být někdy náročné a přinášet spoustu různých emocí a myšlenek, se kterými si nevíme rady. Někdy nás zahltí, někdy je zvládneme a někdy od nich raději utíkáme. Následující techniku 54321 možná řada z nás zná. Kolik z nás ji ale opravdu využívá, když jsme zahlcení? Rychle nás dostane zpět do přítomného momentu, do teď a tady.</p>",
@@ -2108,6 +2197,7 @@
    "key": "tip-5a45fa12",
    "title": "Surfuj na vlně emocí",
    "title_en": "Surf the wave of emotions",
+   "category": "emoce",
    "image": "assets/img/25-07/img_3_big.jpg",
    "cs": {
     "content": "<p>S dnešní tipem #nekaslinasebe budeme surfovat na vlně emocí. Každý z nás <strong>někdy zažívá chvíle, kdy nás emoce zaplaví — úzkost, vztek, smutek, nebo dokonce euforie.</strong> Někdy se snažíme vlnu „rozbít“ nebo před ní utéct. Vyhnout se, bojovat pro ni nebo se jí někdy nechat zahltit a skoro se v ní utopit. Ale víš co? Lepší je se na ni naučit surfovat. Možná to bude zprvu trochu nejisté, ale čím častěji to zkusíš, tím jistější na tom surfu budeš. Stejně tak, jak když se učíš novou dovednost. Jdem surfovat? Dnešní <strong>tip #nekaslinasebe ti pomůže se s problémy a trápeními neztotožňovat</strong>. Umožní ti si je uvědomit a odstoupit od nich. Proč jednoduché odstoupení pomáhá? Najednou se s nimi nemáš tendenci tolik identifikovat. Už <strong>nejsou součástí tebe, už jsou vedle tebe a dá se s nimi pracovat s různých stran. Odstoupením získáš mnohem více možností, jak na ně nahlížet a jak s nimi pracovat.</strong> Tip #nekaslinasebe je využit z knížky: <strong><a href=\"https://obchod.portal.cz/hry-a-procvicovani/panika-z-paniky\">\"Panika z paniky\"</a></strong>.Děkuji portálu za spolupráci.</p>",
@@ -2145,6 +2235,7 @@
    "key": "tip-770aac99",
    "title": "Tvoř vlastníma rukama",
    "title_en": "Create with your own hands",
+   "category": "fyzicko",
    "image": "assets/img/25-12/img_5_big.jpg",
    "cs": {
     "content": "<p><strong>Kdy naposled jsme něco (vy)tvořili vlastníma rukama?</strong> Ať už jde o nějakou kreativní činnost, keramiku, háčkování, hraní na hudební nástroj, zahradničení nebo třeba pečení. Aktivity, na které <strong>v běžném denním shonu zapomínáme a bereme je často jako ztrátu času.</strong> Přitom si právě u nich většinou nejlépe odpočineme a vyčistíme hlavu. Tip pro tebe připravila psycholožka Nikča, ze známého instagramového profilu <strong><a href=\"https://www.instagram.com/psychokoutek/\">@psychokoutek</a></strong>. Nikčo, moc velké díky. Teď už hurá na to.</p>",
@@ -2177,6 +2268,7 @@
    "key": "tip-993b98a7",
    "title": "Co mám ve své moci",
    "title_en": "What is in my power",
+   "category": "mentalko",
    "image": "assets/img/25-21/img_2_big.jpg",
    "cs": {
     "content": "<p>Stává se ti někdy, že se <strong>trápíš věcmi, které ve skutečnosti nemůžeš ovlivnit?</strong> Nemůžeme ovlivnit například <strong>to, co si o nás druzí lidé myslí nebo jaké mají pocity, neovlivníme to, zda někde začne válka, neovlivníme fakt, že každý z nás stárneme a spoustu dalších věcí.</strong> Když vnímáme, že nemáme věci pod kontrolou, může to v nás vyvolat náročné emoce, jako je úzkost nebo bezmoc. V takové situaci je pro řadu z nás užitečné, když si lépe uvědomíme, co v takové situaci <strong>MÁME ve své ruce, tedy co můžeme ovlivnit či udělat.</strong></p>",
@@ -2217,6 +2309,7 @@
    "key": "tip-31dc4609",
    "title": "Myšlenky jako bouřka",
    "title_en": "Thoughts like a storm",
+   "category": "mentalko",
    "image": "assets/img/25-07/img_4_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe ti pomůže pracovat s myšlenkami, které se na nás <strong>někdy valí jako bouře.</strong> Někdy se v těchto chvílích cítíme zahlceni a máme pocit, že ztrácíme kontrolu nebo smysl života. Naše <strong>mysl má tendenci ve stresu generovat katastrofické scénáře, zahlcovat nás nekonečným tokem „co (by) kdyby“ a „měl/a jsem“.</strong> Jako by nás uneslo tornádo myšlenek a ne a ne nás pustit. Co kdybychom dnes místo boje zkusili vědomě pozorovat a pracovat s těmito myšlenkami?</p>",
@@ -2248,6 +2341,7 @@
    "key": "tip-fccfd4a6",
    "title": "Dovol si cítit se dobře",
    "title_en": "Allow yourself to feel good",
+   "category": "emoce",
    "image": "assets/img/25-19/img_3_big.jpg",
    "cs": {
     "content": "<p>Zažili jste někdy ten pocit, kdy si <strong>vyčítáte nebo se viníte za to, když se chvílí cítíte dobře? </strong>Když se nemáme úplně hezky, dobře a hej, někdy je opravdu složité cítit se hezky, spokojeně a dobře. Natož když řešíme nějaké problémy či trápení. Jako bychom někdy měli pocit, že bychom se měli cítit špatně, dokud problém či trápení nevyřešíme. Na terapiích často slýchávám: <strong>No jo Terko, sice jsem se chvilku cítila dobře, ale stejně se mi ještě nepovedlo….Stejně jsem ještě nedokázala…</strong> Co s tím? Pojďme se podívat, <strong>jak se cítit dobře i přesto, že třeba dnes (nebo dlouhodobě) něco řešíme.</strong></p>",
@@ -2279,6 +2373,7 @@
    "key": "tip-696e251b",
    "title": "Odlož pytel problémů",
    "title_en": "Put down the sack of problems",
+   "category": "fyzicko",
    "image": "assets/img/25-20/img_2_big.jpg",
    "cs": {
     "content": "<p>Napětí v těle a bolesti mohou někdy vyjadřovat naše problémy. Problém či nepříjemná situace působí v těle jako křeč a způsobuje napětí. Pokud je tělo sevřeno potížemi, bere na sebe jejich podobu, a to nám paradoxně může stěžovat práci s nimi. Jak se uvolnit a na chvíli tělu dopřát odpočinek a přestávku? Někdy necháváme své tělo v napětí a křeči tak dlouho, že pak nevíme, jaké to je “bez nich” a tak se postupně stáváme takovým pomníčkem našich problémů. Jak z toho ven? Pojďme se na to společně podívat.</p>",
@@ -2310,6 +2405,7 @@
    "key": "tip-5a7a16e2",
    "title": "Stres a tunelové vidění",
    "title_en": "Stress and tunnel vision",
+   "category": "mentalko",
    "image": "assets/img/25-19/img_4_big.jpg",
    "cs": {
     "content": "<p>Stres je jedním z hlavních příčin zahlcení a úzkostí, které nám v danou chvíli zužují naše vnímání. Jako bychom se nacházeli <strong>v tunelovém vidění. Věci jsou těžší, zdají se náročnější a někdy nevidíme světlo na konci tunelu.</strong> Pokud se někdy nacházíme v tunelu a nevíme, jak z něho ven, dnešní tip #nekaslinasebe nám s tím pomůže. Připraveni létat? Pojďme na to.</p>",
@@ -2345,6 +2441,7 @@
    "key": "tip-e63edc09",
    "title": "Řekni ano svým potřebám",
    "title_en": "Say yes to your own needs",
+   "category": "socialko",
    "image": "assets/img/24-31/img_2_big.jpg",
    "cs": {
     "content": "<p>Vzpomeňme si na tu chvíli, kdy jsme řekli ano a mysleli ne, kdy jsme si chtěli odpočinout, ale…, kdy jsme plánovali výlet/setkání s kamarády, ale nakonec… Možná se vám také někdy stává, že upřednostníte potřeby či přání druhého člověka. Jednou za čas je to v pořádku. Co když ale nedbáme na své hodnoty a potřeby? Co když někdy cítíme, že chceme jít ven, být s kamarády nebo třeba mít večer pro sebe? Co když už toho je na nás moc a my potřebujeme zvolnit? Co když dáváme víc než bereme? Jak z toho ven? Dnešní tip #nekaslinasebe nám s tím pomůže. Tak hurá na něj.</p>",
@@ -2375,6 +2472,7 @@
    "key": "tip-9f573a07",
    "title": "Když se mi nechce: představivost",
    "title_en": "When I don't feel like it: imagination",
+   "category": "mentalko",
    "image": "assets/img/24-48/img_2_big.jpg",
    "cs": {
     "content": "<p><strong>Taky se vám někdy prostě nechce?</strong> Racionálně víte, že pokud se jen maličko překonáte, to, co máte dělat, vás může bavit nebo se na to dokonce těšíte. Pak přijde ale <strong>ten okamžik, kdy máte začít a najednou je to těžké.</strong> Děláte jiné věci, než máte. Já se s tímhle trápím dost často. Co s tím? Dneska se společně podíváme na to, jak můžeme využít naší představivost (imaginaci) k “dokopání se” začít.</p>",
@@ -2402,6 +2500,7 @@
    "key": "tip-cde72f2d",
    "title": "Vypni autopilota",
    "title_en": "Switch off the autopilot",
+   "category": "mentalko",
    "image": "assets/img/24-48/img_3_big.jpg",
    "cs": {
     "content": "<p>Někdy jednáme na autopilota a nepřemýšlíme nad tím, co děláme. Často nám autopilot pomáhá. Někdy je ale fajn se <strong>na věc podívat z nového úhlu nebo zkusit něco jiného.</strong> Vrátit se k “mysli začátečníka”. Přesně to si dnes zkusíme. Vrátíme svou mysl do “začátečníka”, ať ji trochu probudíme. Najednou se vrátí do přítomného okamžiku a začne si všímat věcí, jako kdyby je viděla poprvé. Možná si teď říkáte: <strong>Proč bych to jako měl/a dělat?</strong> Vrácení se do přítomného okamžiku snižuje množství stresu a vytrhává nás z často začarovaných kruhů, ve kterých se točíme. Vytrhává nás z naší hlavy (myšlenek) a emocí. Připraveni? Dnešní tip #nekaslinasebe má jen jednu variantu.</p>",
@@ -2430,6 +2529,7 @@
    "key": "tip-58141772",
    "title": "Metafory pro emoce: obraz",
    "title_en": "Metaphors for emotions: a picture",
+   "category": "emoce",
    "image": "assets/img/25-10/img_4_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe nás zavede do světa metafor. Ukáže, jak mocné mohou být metafory při práci s emocemi, myšlenkami a každodenními výzvami. <strong>Metafory dokážou to, co obyčejná slova neumí — přinášejí jasnost, úlevu a novou perspektivu.</strong> Když se na problém podíváme jako na cestu, bouři nebo těžký batoh, najednou víme, co dělat nebo co může být náš další krok.</p>",
@@ -2458,6 +2558,7 @@
    "key": "tip-98a25b8a",
    "title": "Energetický koktejl",
    "title_en": "Energy audit",
+   "category": "mentalko",
    "image": "assets/img/25-07/img_2_big.jpg",
    "cs": {
     "content": "<p>Dnes pro tebe máme tip, který vychází z koučovací techniky, nazývané tzv. energetický kotel. Připravila nám ho psycholožka Nikča ze známého instagramového profilu <strong><a href=\"https://www.instagram.com/psychokoutek/\">@psychokoutek</a></strong>. Podle názvu už možná odvodíš, že budeš mapovat množství své energie. Skvělé je, že <strong>energetický kotel lze využít na jakékoliv téma, jehož jednotkou je množství něčeho – energie, času, motivace, zdrojů</strong>. Takže je jen na tobě, jak jej využiješ. Jdeme na to?</p>",
@@ -2485,6 +2586,7 @@
    "key": "tip-fb03dea7",
    "title": "Oslav malé úspěchy",
    "title_en": "Celebrate small wins",
+   "category": "mentalko",
    "image": "assets/img/25-07/img_5_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe nás <strong>naučí rozpoznat a oslavit naše malé každodenní úspěchy — i když se nám někdy může zdát, že to nebyl “dokonalý a úspěšný\" den.</strong> Naše mysl totiž často přehnaně zdůrazňuje, co jsme nezvládli, a ignoruje to, co se nám podařilo. Mrcha je to, ta mysl! Tento kritický pohled může vést k pocitům selhání, zklamání, zahlcení nebo vyčerpání. Stává se ti to někdy taky? Dnes změníme perspektivu a <strong>začneme vnímat to, co si zaslouží ocenění.</strong> Připraveni na přesměrování pozornosti?</p>",
@@ -2512,6 +2614,7 @@
    "key": "tip-705019f7",
    "title": "Zaměř svou pozornost",
    "title_en": "Direct your attention",
+   "category": "mentalko",
    "image": "assets/img/25-09/img_3_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe nám pomůže zaměřit svou pozornost tam, kde ji chceme mít – na to, co je pro náš <strong>důležité a co nám dává (dlouhodobě) smysl.</strong> Často se totiž stává, že se naše myšlenky soustředí na problémy, obavy nebo nepříjemné emoce, situace či zážitky. A i když se jim snažíme „vyhnout“, čím víc s nimi bojujeme, tím silnější se zdají. Znáš to? Já jo. <strong>Boj nepomáhá. Potřebujeme kultivovat přesný opak.</strong> Pracovat s tím, že to tak je a změnit pozornost a naše zaměření. Proto si dnes vyzkoušíme jednoduché cvičení, které ti pomůže přesměrovat pozornost tam, kam ji opravdu chceš dát. Tak hurá na to.</p>",
@@ -2546,6 +2649,7 @@
    "key": "tip-ab7199fa",
    "title": "Rozhýbej se",
    "title_en": "Get moving",
+   "category": "fyzicko",
    "image": "assets/img/25-10/img_2_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe nám připomene, že <strong>i v tom nejrušnějším dni je čas na pohyb.</strong> Možná si teď říkáme: Kdy? Jak? Ale věř mi, i pár minut, kdy se rozhýbeme, dokáže zázraky. Pohyb není jen pro lepší postavu, je to <strong>způsob, jak dát tělu a mysli odpověď na stres, jak znovu načerpat energii a vrátit se zpět do přítomnosti. </strong>Jde o to, najít způsob, jak se hýbat, i když máme někdy pocit, že na to nemáme čas.</p>",
@@ -2573,6 +2677,7 @@
    "key": "tip-183c43a6",
    "title": "Zapoj zvědavost",
    "title_en": "Get curious",
+   "category": "emoce",
    "image": "assets/img/25-10/img_3_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe nás pozve k tomu, abychom <strong>při nepříjemných/intenzivních emocích a myšlenkách zapojili zvědavost.</strong> Možná si teď říkáme: Zvědavost? Fakt? Když mi je mizerně, chci utéct, ne si hrát na detektiva! Ale právě zvídavost nám pomůže přerušit začarovaný kruh nepříjemných myšlenek a najít nový pohled na situaci. <strong>Zvědavost totiž nepřináší soudy, jen otázky a poznání.</strong></p>",
@@ -2601,6 +2706,7 @@
    "key": "tip-0977fc73",
    "title": "Zkontroluj si baterky: jak na tom jsi",
    "title_en": "Check your batteries: how are you doing",
+   "category": "fyzicko",
    "image": "assets/img/25-13/img_2_big.jpg",
    "cs": {
     "content": "<p>Při dnešním tipu #nekaslinasebe si společně <strong>zkontrolujeme svou fyzickou a psychickou baterku</strong>. Dnes si můžeš zkusit vyšrafovat své baterky a zjistit, jak jsi na tom s energií.</p>",
@@ -2630,6 +2736,7 @@
    "key": "tip-2cdcc5e0",
    "title": "Vyvážené jídlo: středa",
    "title_en": "Balanced food: Wednesday",
+   "category": "fyzicko",
    "image": "assets/img/24-06/img_4_big.jpg",
    "cs": {
     "content": "<p>Při středečním tipu #nekaslinasebe se zaměříš na jednu z hlavních složek tvého <strong>SOS systému</strong> (<strong>S</strong>pánek,<strong>O</strong>dpočinek, <strong>S</strong>trava), a tou je <strong>strava</strong>. Vyvážené jídlo vyživuje nejen tělo, ale i náš mozek. Ovlivňuje naše myšlenky, emoce a celkovou energii. Tip pro tebe připravila psycholožka Nikča, ze známého instagramového profilu <strong><a href=\"https://www.instagram.com/psychokoutek/\">@psychokoutek</a></strong>. Nikčo, moc velké díky. Teď už hurá na to.</p>",
@@ -2658,6 +2765,7 @@
    "key": "tip-d9324efc",
    "title": "Zavři oči: úterý",
    "title_en": "Close your eyes: Tuesday",
+   "category": "fyzicko",
    "image": "assets/img/25-16/img_2_big.jpg",
    "cs": {
     "content": "<p>Úterní tip je poměrně jednoduchý. Dnes si jen tak na chvilku zavři oči. Nic víc.</p>",
@@ -2686,6 +2794,7 @@
    "key": "tip-041f134d",
    "title": "Naplánuj si odpočinek",
    "title_en": "Schedule your rest",
+   "category": "mentalko",
    "image": "assets/img/25-19/img_4_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe nás naučí plánovat čas na odpočinek a péči o sebe. V dnešní uspěchané době máme často pocit, že relax je luxus, který si nemůžeme dovolit. Pravda je ale taková, že bez odpočinku naše tělo i mysl vyčerpáme a výkon, radost i schopnost zvládat výzvy klesají. Když si plánujeme práci a povinnosti, naplánujme si také čas na sebe — zasloužíme si to.</p>",
@@ -2713,6 +2822,7 @@
    "key": "tip-d43c52da",
    "title": "Rozhýbej se: i v rušném dni",
    "title_en": "Get moving: even on a busy day",
+   "category": "fyzicko",
    "image": "assets/img/25-23/img_5_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe nám připomene, že <strong>i v tom nejrušnějším dni je čas na pohyb.</strong> Možná si teď říkáme: Kdy? Jak? Ale věř mi, že i pár minut, kdy se rozhýbeš, dokáže dělat zázraky. Pohyb není jen pro lepší postavu, je to <strong>způsob, jak dát tělu a mysli jasnou odpověď na stres, jak znovu načerpat energii a vrátit se zpět do přítomnosti.</strong> Jde o to, najít způsob, jak se hýbat, i když máme někdy pocit, že na to někdy nemáme čas.</p>",
@@ -2740,6 +2850,7 @@
    "key": "tip-d9e6a538",
    "title": "Zapoj zvědavost: s výzkumy",
    "title_en": "Get curious: with research",
+   "category": "emoce",
    "image": "assets/img/25-24/img_4_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe nás pozve k tomu, abychom <strong>při nepříjemných/intenzivních emocích a myšlenkách zapojili zvědavost.</strong> Fůru zvědavosti. Možná si teď říkáme: Zvědavost? Fakt? Když mi je mizerně, chci utéct, ne si hrát na zvědavého detektiva! Ale právě zvídavost nám pomůže přerušit začarovaný kruh nepříjemných myšlenek a emocí a najít nový pohled na situaci. <strong>Zvědavost totiž nepřináší soudy (další myšlenky a emoce), naopak. Zajímá se a prozkoumává.</strong></p>",
@@ -2772,6 +2883,7 @@
    "key": "tip-3315517f",
    "title": "Metafory pro emoce",
    "title_en": "Metaphors for emotions",
+   "category": "emoce",
    "image": "assets/img/25-24/img_5_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip #nekaslinasebe nás zavede do světa metafor. Ukáže, jak mocné mohou být metafory při práci s emocemi, myšlenkami a každodenními výzvami. <strong>Metafory dokážou to, co obyčejná slova neumí — přinášejí jasnost, úlevu a novou perspektivu.</strong> Když se na problém podíváme jako na cestu, bouři nebo těžký batoh, najednou víme, co dělat a co může být naším dalším krokem. V terapii je využívám každý den. Tak jdeme na to?</p>",
@@ -2800,6 +2912,7 @@
    "key": "tip-15441454",
    "title": "Místo musím můžu a chci",
    "title_en": "From \"I must\" to \"I can\" and \"I want\"",
+   "category": "mentalko",
    "image": "assets/img/25-25/img_2_big.jpg",
    "cs": {
     "content": "<p>Když ke mně lidé přicházejí na terapii, často cítí tlak. Říkají: <strong>Musím být produktivní. Musím být lepší, hezčí, hubenější atd. Musím být klidnější. Musím… </strong>A čím víc si to říkají, tím těžší to celé je. Možná to znáte taky. Slovo <strong>musím</strong> v sobě nese povinnost, tlak a často i odpor k činnosti, kterou máme a chceme dělat. Dnešní tip #nekaslinasebe bude o tom, jak <strong>pracovat s rozdílem mezi musím, můžu a chci.</strong> Protože když si dovolíme změnit perspektivu, můžeme objevit více <strong>svobody, lehkosti a zvědavosti.</strong></p>",
@@ -2828,6 +2941,7 @@
    "key": "tip-57105589",
    "title": "Buď v tichu",
    "title_en": "Be in silence",
+   "category": "mentalko",
    "image": "assets/img/25-25/img_3_big.jpg",
    "cs": {
     "content": "<p>Kdy naposledy jste byli opravdu v tichu? Bez hudby, podcastu, sociálních sítí, bez neustálého proudu informací a hluku každodenního života? <strong>Ticho je dnes téměř vzácnost.</strong> Jsme zvyklí neustále něco poslouchat, konzumovat obsah, přepínat mezi přísuny informací. Jakmile nastane ticho, většinou se ho snažíme rychle zaplnit. Ale proč? Možná proto, že <strong>v tichu se ozýváme my sami.</strong> Najednou slyšíme svoje myšlenky, emoce, obavy, ale také se mohou začít vynořovat nové perspektivy a nápady. To může být děsivé i osvobozující zároveň. Ticho je skvělým nástrojem, jak se naladit sami na sebe a zklidnit. Pojďme si to dnes společně ukázat. Připraveni?</p>",
@@ -2855,6 +2969,7 @@
    "key": "tip-d2a8e7aa",
    "title": "Čůrací tip: návrat do přítomnosti",
    "title_en": "The pee break tip: back to the present",
+   "category": "mentalko",
    "image": "assets/img/24-12/img_3_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip nekaslinasebe je velmi <strong>rychlý a jednoduchý</strong>. Tenhle tip #nekaslinasebe ti pomůže si uvědomit, kde se právě nacházíš ve svých myšlenkách a emocích (budoucnost, minulost) a rychle tě jednoduchým uvědoměním <strong>vrátí zpátky do přítomnosti</strong>. Protože jak jsme si řekli u prvního tipu. To, co můžeš změnit, se nachází <strong>teď a tady</strong>. Tak hurá na tip.</p>",
@@ -2886,6 +3001,7 @@
    "key": "tip-4d3a1235",
    "title": "Surfuj na vlně emocí: znovu",
    "title_en": "Surf the wave of emotions: again",
+   "category": "emoce",
    "image": "assets/img/25-07/img_3_big.jpg",
    "cs": {
     "content": "<p>S dnešní tipem #nekaslinasebe budeme surfovat na vlně emocí. Každý z nás <strong>někdy zažívá chvíle, kdy nás emoce zaplaví — úzkost, vztek, smutek, nebo dokonce euforie.</strong> Někdy se snažíme vlnu „rozbít“ nebo před ní utéct. Vyhnout se, bojovat pro ni nebo se jí někdy nechat zahltit a skoro se v ní utopit. Ale víš co? Lepší je se na ni naučit surfovat. Možná to bude zprvu trochu nejisté, ale čím častěji to zkusíš, tím jistější na tom surfu budeš. Stejně tak, jak když se učíš novou dovednost. Jdem surfovat? Dnešní <strong>tip #nekaslinasebe ti pomůže se s problémy a trápeními neztotožňovat</strong>. Umožní ti si je uvědomit a odstoupit od nich. Proč jednoduché odstoupení pomáhá? Najednou se s nimi nemáš tendenci tolik identifikovat. Už <strong>nejsou součástí tebe, už jsou vedle tebe a dá se s nimi pracovat z různých stran. Odstoupením získáš mnohem více možností, jak na ně nahlížet a jak s nimi pracovat.</strong> Tip #nekaslinasebe je využit z knížky: <strong><a href=\"https://obchod.portal.cz/hry-a-procvicovani/panika-z-paniky\">\"Panika z paniky\"</a></strong>.Děkuji portálu za spolupráci.</p>",
@@ -2916,6 +3032,7 @@
    "key": "tip-7d6db2e7",
    "title": "Protáhni se: pátek",
    "title_en": "Stretch your body: Friday",
+   "category": "fyzicko",
    "image": "assets/img/24-08/img_2_big.jpg",
    "cs": {
     "content": "<p>Páteční tip #nekaslinasebe na protažení těla si pro nás připravila psycholožka Nikča ze známého instagramového profilu <strong><a href=\"https://www.instagram.com/psychokoutek/\">@psychokoutek</a></strong>. No jen ruku na srdce, <strong>jak často protahuješ své tělo, když sedíš za počítačem nebo u televize?</strong> Možná se ptáš \"Proč bych se měl/a protahovat?\" Při protažení těla <strong>přirozeně prohloubíš své dýchání. Dech pomáhá při regulaci emocí, myšlenek a napomáhá k lepšímu soustředění</strong>. Tak hurá na to.</p>",
@@ -2944,6 +3061,7 @@
    "key": "tip-8df3c29c",
    "title": "Vyvážené jídlo: uprostřed týdne",
    "title_en": "Balanced food: midweek",
+   "category": "fyzicko",
    "image": "assets/img/24-06/img_4_big.jpg",
    "cs": {
     "content": "<p>Při stredečním tipu #nekaslinasebe se zaměříš na jednu z hlavních složek tvého <strong>SOS systému</strong> (<strong>S</strong>pánek,<strong>O</strong>dpočinek, <strong>S</strong>trava), a tou je <strong>strava</strong>. Vyvážené jídlo vyživuje nejen tělo, ale i náš mozek. Ovlivňuje naše myšlenky, emoce a celkovou energii. Tip pro tebe připravila psycholožka Nikča, ze známého instagramového profilu <strong><a href=\"https://www.instagram.com/psychokoutek/\">@psychokoutek</a></strong>. Nikčo, moc velké díky. Teď už hurá na to.</p>",
@@ -2971,6 +3089,7 @@
    "key": "tip-b6ccc2c6",
    "title": "Vědomý šálek: zpomal",
    "title_en": "A mindful cup: slow down",
+   "category": "mentalko",
    "image": "assets/img/25-39/img_2_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip ti pomůže na chvíli trochu <strong>zpomalit</strong>. V dnešní době máme kolem sebe každý den spousty podnětů – ať už doma, v práci, na internetu, na sociálních sítích. Jak často si během dne řekneš, <strong>že spěcháš nebo nestíháš?</strong> Lehko se nám ve spěchu stane, že se oddálíme sami od sebe a někdy ani nevíme, jak ten den vlastně uběhnul. S tím si můžeme (nejen) dnes pomoct. Můžeme se během dne <strong>vědomě zastavit, ať už na kratší nebo delší chvilku, abychom se vrátili na chvíli sami k sobě a ten spěch a chaos trochu restartovali.</strong> Bonusem je, že takové zastavení prokazatelně pomáhá snižovat stres, zlepšuje pozornost a náladu. Tak jdem na to? Jak to může vypadat v praxi?</p>",
@@ -2998,6 +3117,7 @@
    "key": "tip-f7786048",
    "title": "Laskavý dotek",
    "title_en": "Gentle touch",
+   "category": "fyzicko",
    "image": "assets/img/25-43/img_2_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip nám pomůže dostat se do užšího kontaktu s vlastním tělem. Ukotví v přítomnosti a navodí příjemné pocity. Při laskavém dotyku se v našem těle začne uvolňovat oxytocin. Zajímavostí je, že mozek navíc nerozlišuje, jestli se nás dotýká někdo jiný nebo my sami. Tak hurá na to. Tip pro tebe připravila <strong>psycholožka Bára Vavřichová</strong>, ze známého instagramového profilu <strong><a href=\"https://www.instagram.com/selfcare_liska/\">selfcare_liska</a></strong>.</p>",
@@ -3025,6 +3145,7 @@
    "key": "tip-6bfa6a63",
    "title": "Technika STOP",
    "title_en": "The STOP technique",
+   "category": "mentalko",
    "image": "assets/img/25-43/img_4_big.jpg",
    "cs": {
     "content": "<p>Zažíváte někdy intenzivní emoce a myšlenky, které nějak nejdou zastavit? Hlava jede na plné obrátky. Overthinking, zahlcení a pocit neustálého “ještě musím, odpočinu si až..”. Nebo je to naopak? Už se vám nic moc nechce, ztrácíte smysl a energie jakoby odešla pryč? Ať už se nacházíte v zahlcení, kde je té energie až moc nebo naopak ve stavu zamrznutí “mouchy snězte si mě”, je z toho cesta ven. Jaká? Dnes se společně naučíme techniku STOP, která nás poměrně rychle dokáže ze zahlcení či zamrznutí dostat zpět do teď a tady. Tam, kde se energie vyváží tak, aby ji nebylo moc nebo málo. Tam, kde dokážeme s emocemi a myšlenkami mnohem lépe pracovat. Jdeme na to?</p>",
@@ -3052,6 +3173,7 @@
    "key": "tip-7341983d",
    "title": "Zkontroluj si baterky: konec pracovního týdne",
    "title_en": "Check your batteries: end of the working week",
+   "category": "fyzicko",
    "image": "assets/img/24-06/img_5_big.jpg",
    "cs": {
     "content": "<p>Při dnešním tipu #nekaslinasebe si <strong>zkontroluješ svou fyzickou a psychickou baterku</strong>. Dnes si můžeš zkusit vyšrafovat své baterky a zjistit, jak jsi na tom energeticky při konci pracovního týdne.</p>",
@@ -3079,6 +3201,7 @@
    "key": "tip-8b719ad6",
    "title": "Potápěčský reflex: zklidnění",
    "title_en": "Diving reflex: calm down",
+   "category": "fyzicko",
    "image": "assets/img/24-07/img_2_big.jpg",
    "cs": {
     "content": "<p>Při dnešním tipu využiješ <strong>tzv. potápěčský reflex</strong>. Díky němu dojde <strong>k rychlému zklidnění těla i mysli</strong>. Potápečský reflex je přirozená fyziologická reakce těla na ponoření se do studené vody. Studená voda stimuluje nervus vagus a aktivuje nervové buňky (tzv. cholinergní neurony). Vrátí tě do tzv. okna tolerance, které si můžeš přestavit jako stav optimální prožívání. Ve chvíli, kdy se nacházíme v okně, jsme schopni racionálně uvažovat, reflektovat a rozlišovat, dobře fungovat a rozhodovat se, aniž bychom se cítili ochromeni a zahlceni. Tip využij ve chvíli, kdy je toho na tebe moc, cítíš se zahlceně, v úzkosti atd. Tak hurá na to.</p>",
@@ -3106,6 +3229,7 @@
    "key": "tip-bbade534",
    "title": "Emoční soudce a emoční vědec",
    "title_en": "Emotional judge and emotional scientist",
+   "category": "emoce",
    "image": "assets/img/26-08/img_2_big.jpg",
    "cs": {
     "content": "<p>Dnešní tip nekaslinasebe nám ukáže jiný pohled na emoce. <strong>Emoce jsou s námi odjakživa. Jsou nápomocné a užitečné.</strong> Často máme ale pocit, že emoce víc škodí, než pomáhají. Sabotují naše zdraví, podkopávají výkon a komplikují vztahy k sobě, i k ostatním. Když se objeví, jako by nás zevnitř na chvíli ovládaly, tahaly za nitky a přebíraly kontrolu. Znáte to taky? Strach a úzkost paralyzují právě ve chvílích, kdy potřebujeme jednat. Vztek vypíná rácio (logiku) ve chvíli, když bychom se potřebovali rozhodovat s čistou hlavou. Smutek projíždí tělem jako silná a intenzivní vlna. Pokud se nacházíme <strong>uvnitř emoční vlny</strong>, je téměř nemožné vidět, jak by emoce mohly být jakkoliv užitečné. Nevidíme celek, nevidíme smysl a možná se v nich někdy ztrácíme. Chceme je vypnout a raději nemít. Jenže <strong>vypínač ani zázračná pilulka na vyřešení emocí neexistuje.</strong> Emoce jsou klíčové pro přežití, stejně jako náš dech. Nejde o to je odstranit nebo proti nim bojovat. Jde o to, se s nimi <strong>naučit pracovat tak, aby nepřebíraly kontrolu. Jak na to?</strong> V dnešním tipu se podíváme na rozdíl mezi emočním soudcem a emočním vědcem.</p>",

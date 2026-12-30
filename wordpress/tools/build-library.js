@@ -7,6 +7,7 @@
  *
  * Input:  tips/, assets/img/, tools/data/english.json (texts from the dev branch),
  *         tools/data/english-extra.js (tip names and missing translations)
+ *         tools/data/categories.js (category of each tip)
  * Output: tools/data/library.json
  */
 const fs = require('fs');
@@ -100,6 +101,9 @@ function imageFile(src) {
 
 const en = new Map(readJson(path.join(DATA, 'english.json'), []).map((e) => [e.id, e]));
 const extra = require('./data/english-extra.js');
+const categories = require('./data/categories.js');
+const baseName = (title) => title.split(/:|(?<=\?) /)[0];
+const categoryOf = (title) => categories.find((c) => c.tips.includes(baseName(title)))?.slug || '';
 /** The dev translations invented a different English hashtag every time; the brand is #nekaslinasebe. */
 const fixTag = (h) => h.replace(/#(?:tak(?:e|ing)|be|self|focus|don)(?:[\w'’]*)/gi, '#nekaslinasebe');
 /** *bold* and [text](n), where n is the n-th link in the Czech text. */
@@ -157,17 +161,18 @@ const tips = [...groups.values()].map((g) => {
   const x = extra[g.key] || {};
   for (const f of FIELDS) if (x[f] && cs[f]) out[f] = markup(x[f], cs[f], !f.startsWith('min'), `${g.key}.${f}`);
   return {
-    key: g.key, title: x.title_cs || '', title_en: x.title || '', image: g.image || '', cs, en: out,
+    key: g.key, title: x.title_cs || '', title_en: x.title || '', category: categoryOf(x.title_cs || ''), image: g.image || '', cs, en: out,
     uses: g.uses, otherVersions: [...g.versions.values()].slice(0, -1),
     missingEnglish: FIELDS.filter((f) => cs[f] && !out[f]),
   };
 });
 
-fs.writeFileSync(path.join(DATA, 'library.json'), JSON.stringify({ tips, weeks }, null, 1) + '\n');
+fs.writeFileSync(path.join(DATA, 'library.json'), JSON.stringify({ categories: categories.map(({ tips: _, ...c }) => c), tips, weeks }, null, 1) + '\n');
 console.log(`${weeks.length} weeks, ${dirs.length * 6 - problems.length - placeholders} pages -> ${tips.length} tips`);
 console.log(`no image: ${tips.filter((t) => !t.image).length}, no practice text: ${tips.filter((t) => !t.cs.min1 && !t.cs.min5 && !t.cs.min15 && !t.cs.practice).length}`);
 console.log(`tips with missing English: ${tips.filter((t) => t.missingEnglish.length).length}, several versions: ${tips.filter((t) => t.otherVersions.length).length}`);
 console.log(`placeholder pages ("Tip tady ještě není"): ${placeholders}`);
 const names = tips.map((t) => t.title);
 console.log(`unnamed: ${names.filter((n) => !n).length}, duplicate names: ${names.length - new Set(names).size}, unused extras: ${Object.keys(extra).filter((k) => !groups.has(k)).join(' ') || 'none'}`);
+console.log(`without category: ${tips.filter((t) => !t.category).map((t) => t.title).join(', ') || 'none'}, category names matching no tip: ${categories.flatMap((c) => c.tips).filter((n) => !names.some((t) => baseName(t) === n)).join(', ') || 'none'}`);
 if (problems.length) console.log('skipped:', problems.join(', '));
