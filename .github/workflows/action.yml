@@ -67,6 +67,7 @@ jobs:
             **/.github*/**
             **/scripts/*
             **/node_modules*
+            wordpress/**
 
   dev-prepare:
     name: DEV - Prepare for GitHub Pages
